@@ -4,7 +4,7 @@
 
 提交前机械检查你的提交包是否干净、可复现、没有把「给你自己用的开发工具」混进「给评委看的东西」。任何能执行 Python 的环境都能用，不需要 Codex、不需要特定 agent、不需要装任何第三方库。
 
-[![CI](https://github.com/WuxieLUK/hackathon-submission-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/WuxieLUK/hackathon-submission-guard/actions)
+[![CI](https://github.com/EAnge1o/hackathon-submission-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/EAnge1o/hackathon-submission-guard/actions)
 [![PyPI version](https://img.shields.io/pypi/v/hackathon-submission-guard.svg)](https://pypi.org/project/hackathon-submission-guard/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -48,7 +48,7 @@ pip install hackathon-submission-guard
 ### 方式二：直接跑（零安装）
 
 ```bash
-git clone https://github.com/WuxieLUK/hackathon-submission-guard.git
+git clone https://github.com/EAnge1o/hackathon-submission-guard.git
 cd hackathon-submission-guard
 python guard.py <提交目录>
 ```

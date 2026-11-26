@@ -33,9 +33,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/WuxieLUK/hackathon-submission-guard"
-Repository = "https://github.com/WuxieLUK/hackathon-submission-guard"
-Issues = "https://github.com/WuxieLUK/hackathon-submission-guard/issues"
+Homepage = "https://github.com/EAnge1o/hackathon-submission-guard"
+Repository = "https://github.com/EAnge1o/hackathon-submission-guard"
+Issues = "https://github.com/EAnge1o/hackathon-submission-guard/issues"
 
 [project.scripts]
 hackathon-lint = "hackathon_guard.cli:main"
