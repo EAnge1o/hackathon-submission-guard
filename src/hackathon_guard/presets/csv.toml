@@ -1,0 +1,13 @@
+# 仅 CSV 交付的最小预设
+required_files = ["final_submission.csv"]
+
+dev_tool_files = []
+workspace_markers = []
+placeholders = ["TODO:", "FIXME:"]
+template_markers = []
+secret_markers = []
+junk_extensions = []
+junk_names = ["__pycache__", ".DS_Store"]
+readme_required_keywords = []
+entry_scripts = []
+

@@ -1,0 +1,69 @@
+# 通用黑客松预设
+required_files = ["final_submission.csv", "README.md", "requirements.txt"]
+
+dev_tool_files = [
+    "build_report_pdf.py",
+    "verify_with_shim.py",
+    "calibrate_mapping.py",
+    "finalize_formal.py",
+    "run_dev.py",
+    "run_refined.py",
+    "run_robust.py",
+    "make_pdf.py",
+    "gen_report.py",
+]
+
+workspace_markers = [
+    "extracted/",
+    "zcode",
+    "workspace",
+    "C:\\Users\\",
+    "C:/Users/",
+    "/Users/",
+    "/home/",
+]
+
+placeholders = [
+    "【待填】",
+    "【待补充】",
+    "<待填>",
+    "<填写>",
+    "| 项目 | 填写 |",
+    "（填写）",
+    "TODO:",
+    "FIXME:",
+]
+
+template_markers = [
+    "请在此处填写",
+    "此处填写",
+    "（请填写",
+    "示例：",
+]
+
+secret_markers = [
+    "api_key",
+    "apikey",
+    "api-key",
+    "access_token",
+    "secret",
+    "password",
+    "passwd",
+    "authorization:",
+]
+
+junk_extensions = [
+    ".pyc", ".pyo", ".pkl", ".pickle", ".joblib",
+    ".ckpt", ".pt", ".pth", ".h5", ".onnx", ".npy", ".npz",
+    ".csv.gz", ".parquet", ".feather",
+    ".zip", ".tar", ".gz", ".7z", ".rar",
+]
+
+junk_names = [
+    ".DS_Store", "Thumbs.db", "desktop.ini",
+    "__pycache__", ".git", ".venv", ".idea", ".vscode",
+]
+
+readme_required_keywords = ["python"]
+entry_scripts = ["run_formal.py", "run.py", "main.py"]
+

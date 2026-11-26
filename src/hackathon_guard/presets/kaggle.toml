@@ -1,0 +1,42 @@
+# Kaggle 竞赛预设
+required_files = ["submission.csv"]
+
+dev_tool_files = [
+    "train.py",
+    "eda.py",
+    "make_submission.py",
+]
+
+workspace_markers = [
+    "/kaggle/input/",
+    "/kaggle/working/",
+    "/Users/",
+    "/home/",
+    "C:\\Users\\",
+]
+
+placeholders = [
+    "TODO:",
+    "FIXME:",
+    "placeholder",
+]
+
+template_markers = []
+
+secret_markers = [
+    "api_key",
+    "token",
+    "password",
+]
+
+junk_extensions = [
+    ".pyc", ".pkl", ".joblib", ".ckpt", ".pt", ".pth", ".h5", ".onnx", ".npy",
+]
+
+junk_names = [
+    ".DS_Store", "__pycache__", ".git", ".ipynb_checkpoints",
+]
+
+readme_required_keywords = ["python", "kaggle"]
+entry_scripts = ["submission.csv", "predict.py"]
+
